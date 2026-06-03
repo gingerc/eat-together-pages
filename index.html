@@ -323,6 +323,26 @@
             color: var(--ink);
         }
 
+        .keyword-strip {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: clamp(0.35rem, 0.9vw, 0.65rem);
+            width: fit-content;
+            font-family: var(--font-display);
+            font-size: clamp(0.95rem, 1.8vw, 1.35rem);
+            font-weight: 800;
+            color: var(--ink);
+        }
+
+        .keyword-strip span {
+            border: clamp(0.08rem, .16vw, 0.12rem) solid var(--ink);
+            border-radius: 999px;
+            padding: clamp(0.22rem, .55vw, 0.36rem) clamp(0.65rem, 1.15vw, 0.9rem);
+            background: #fffaf0;
+            box-shadow: clamp(0.09rem, .25vw, 0.18rem) clamp(0.09rem, .25vw, 0.18rem) 0 var(--ink);
+        }
+
         .accent {
             color: var(--tomato);
         }
@@ -814,6 +834,11 @@
         <div class="slide-content">
             <div class="title-layout">
                 <div class="stack">
+                    <div class="keyword-strip reveal">
+                        <span>松弛</span>
+                        <span>声</span>
+                        <span>循环</span>
+                    </div>
                     <span class="eyebrow reveal">5-minute concept pitch</span>
                     <h1 class="reveal">吃到一块儿去</h1>
                     <p class="big-line reveal">把每天的外卖，变成一首全公司共同承担的午餐音乐。</p>

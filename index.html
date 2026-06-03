@@ -734,6 +734,66 @@
         }
 
         /* ===========================================
+           TEAM INTRO SLIDE
+           =========================================== */
+        .team-layout {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: var(--content-gap);
+            align-items: center;
+            max-height: min(78vh, 720px);
+        }
+
+        .team-name {
+            font-size: clamp(1.7rem, 4.8vw, 3.9rem);
+            max-width: min(90vw, 720px);
+        }
+
+        .member-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: clamp(0.55rem, 1.2vw, 0.95rem);
+        }
+
+        .member-card {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: clamp(0.55rem, 1.1vw, 0.85rem);
+            align-items: center;
+            min-height: clamp(4.8rem, 13vh, 6.6rem);
+        }
+
+        .member-emoji {
+            width: clamp(2.7rem, 5.5vw, 4.2rem);
+            height: clamp(2.7rem, 5.5vw, 4.2rem);
+            display: grid;
+            place-items: center;
+            border: clamp(0.1rem, .18vw, 0.14rem) solid var(--ink);
+            border-radius: 45% 55% 50% 50%;
+            background: #fffaf0;
+            box-shadow: clamp(0.09rem, .25vw, 0.18rem) clamp(0.09rem, .25vw, 0.18rem) 0 var(--ink);
+            font-size: clamp(1.55rem, 3.6vw, 2.7rem);
+            line-height: 1;
+        }
+
+        .member-name {
+            display: block;
+            font-family: var(--font-display);
+            font-size: clamp(1rem, 2vw, 1.45rem);
+            font-weight: 800;
+            line-height: 1;
+            color: var(--ink);
+            margin-bottom: clamp(0.18rem, .4vw, 0.28rem);
+        }
+
+        .member-role {
+            display: block;
+            font-size: var(--small-size);
+            color: var(--ink-soft);
+            font-weight: 700;
+        }
+
+        /* ===========================================
            THANK YOU SLIDE
            =========================================== */
         .thanks-layout {
@@ -811,6 +871,14 @@
                 grid-template-columns: 1fr;
             }
 
+            .team-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .member-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
             .slide::before {
                 inset: clamp(0.4rem, 1vw, 0.6rem);
             }
@@ -818,7 +886,8 @@
             .mapping-grid,
             .moment-grid,
             .value-grid,
-            .commercial {
+            .commercial,
+            .member-grid {
                 max-height: min(62vh, 460px);
             }
         }
@@ -829,7 +898,46 @@
     <nav class="nav-dots" id="navDots" aria-label="Slide navigation"></nav>
     <div class="keyboard-hint">Arrow keys / Space</div>
 
-    <!-- Slide 1: Title -->
+    <!-- Slide 1: Team Intro -->
+    <section class="slide">
+        <div class="slide-content">
+            <div class="team-layout">
+                <div class="stack">
+                    <span class="eyebrow reveal">Team intro</span>
+                    <h1 class="team-name reveal">4个白雪公主<br>+ 2个小矮人</h1>
+                    <p class="big-line reveal">今天的午餐歌，由我们一起端上来。</p>
+                </div>
+                <div class="member-grid reveal">
+                    <div class="card member-card">
+                        <div class="member-emoji">👸</div>
+                        <div><span class="member-name">Carol</span><span class="member-role">部门：公主</span></div>
+                    </div>
+                    <div class="card member-card">
+                        <div class="member-emoji">⛏️</div>
+                        <div><span class="member-name">一帆</span><span class="member-role">部门：小矮人</span></div>
+                    </div>
+                    <div class="card member-card">
+                        <div class="member-emoji">👸</div>
+                        <div><span class="member-name">董董</span><span class="member-role">部门：公主</span></div>
+                    </div>
+                    <div class="card member-card">
+                        <div class="member-emoji">⛏️</div>
+                        <div><span class="member-name">一斗</span><span class="member-role">部门：小矮人</span></div>
+                    </div>
+                    <div class="card member-card">
+                        <div class="member-emoji">👸</div>
+                        <div><span class="member-name">Betta</span><span class="member-role">部门：公主</span></div>
+                    </div>
+                    <div class="card member-card">
+                        <div class="member-emoji">👸</div>
+                        <div><span class="member-name">Kiki</span><span class="member-role">部门：公主</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 2: Title -->
     <section class="slide title-slide">
         <div class="slide-content">
             <div class="title-layout">
